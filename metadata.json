@@ -1,0 +1,7 @@
+{
+  "name": "Adivinhe Quem Sou - Bíblico",
+  "description": "Um jogo onde a IA escolhe um personagem, objeto ou lugar da Bíblia e você deve adivinhar.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
